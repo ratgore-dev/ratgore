@@ -54,14 +54,14 @@
         IFFColor: White
       Tatsumoto:
         gameMapID: Tatsumoto
-        posX: 6000
+        posX: 5000
         posY: 0
         IFFColor: White
         IFFFaction: SHI
       Countsman:
         gameMapID: Countsman
-        posX: -4800
-        posY: 9000
+        posX: -3000
+        posY: 3000
         IFFColor: Purple
         IFFFaction: DSM
       Refuge:
@@ -135,7 +135,7 @@
         posX: -10500
         posY: 1500
       Taypan1AsteroidBelt:
-        gameMapID: Taypan1AsteroidBelt
+        gameMapID: Taypan2AsteroidBelt
         posX: -1050
         posY: -6000
       Taypan2AsteroidBelt:
